@@ -6,7 +6,7 @@
 <title>คุ้มแดด Solar Rooftop</title>
 <meta name="claude:search" content="A Thai and English solar rooftop feasibility calculator. A landing page explains Thai electricity tariffs, Ft, solar potential and costs; the calculator opens on its own page where you pick your electricity user type, enter your province and twelve months of bills or units (normal, TOU or TOD rates), and get a solar system sized with and without a battery, with installation cost, yearly bill after solar, savings, IRR and payback period. Illustrated sky-blue design with a house and rooftop panels, step-by-step form and charts.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&family=Mitr:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --sky:light-dark(#5db8f0,#0d1f4a);--sky2:light-dark(#bfe6ff,#1c3a7a);
@@ -19,8 +19,8 @@
 [data-lang=en] .th{display:none!important}:root:not([data-lang=en]) .en{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Thai","Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Mitr,"IBM Plex Sans Thai",sans-serif;font-weight:500;line-height:1.18;margin:0 0 .45em}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Sans Thai",sans-serif;font-weight:700;line-height:1.18;margin:0 0 .45em}
 h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:21px}
 p{margin:0 0 1em;max-width:68ch}
 p,li,dt,small,.lead,.cap,.hint{text-wrap:pretty}h1,h2,h3,h4,.verdict h3{text-wrap:balance}
@@ -37,7 +37,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,su
 /* nav */
 nav.top{position:sticky;top:0;z-index:50;background:var(--panel);border-bottom:1px solid var(--line);box-shadow:0 4px 14px -10px rgba(10,30,80,.45);padding:0 max(3vw,16px)}
 nav.top .wrap{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-height:64px}
-.logo{font-family:Mitr,sans-serif;font-size:22px;font-weight:500;display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;flex:none}
+.logo{font-family:"Noto Sans Thai",sans-serif;font-size:22px;font-weight:700;display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;flex:none}
 .tabs{display:flex;flex:1 1 auto;justify-content:center;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs a{display:flex;align-items:center;gap:8px;padding:0 14px;height:64px;color:var(--muted);font-weight:600;font-size:16px;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap;flex:none}
@@ -45,11 +45,11 @@ nav.top .wrap{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-heig
 .tabs a:hover{color:var(--ink)}
 .tabs a.on{color:var(--cob);border-bottom-color:var(--cob)}
 .nr{display:flex;align-items:center;gap:10px;flex:none;margin-left:auto}
-.calcbtn{display:inline-flex;align-items:center;gap:8px;background:var(--org);color:#fff;text-decoration:none;font:500 16px Mitr,sans-serif;padding:9px 18px;border-radius:999px;min-height:44px;white-space:nowrap}
+.calcbtn{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--cob) 9%,transparent);color:var(--cob);border:1.5px solid color-mix(in srgb,var(--cob) 28%,transparent);text-decoration:none;font:600 15.5px "Noto Sans Thai",sans-serif;padding:8px 16px;border-radius:12px;min-height:42px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s,transform .2s}.calcbtn:hover{background:var(--cob);border-color:var(--cob);color:light-dark(#fff,#0f1d3a)}
 .calcbtn svg{width:18px;height:18px;fill:currentColor}
-.calcbtn.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--org) 30%,transparent)}
+.calcbtn.on{background:var(--cob);border-color:var(--cob);color:light-dark(#fff,#0f1d3a)}
 .lang{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
-.lang button{background:none;border:0;color:var(--ink);font:600 15px "IBM Plex Sans Thai",sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
+.lang button{background:none;border:0;color:var(--ink);font:600 15px "Noto Sans Thai",sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--cob);color:#fff}
 @media(max-width:1060px){.tabs{order:3;flex-basis:100%;justify-content:flex-start;margin:0 calc(-1 * max(3vw,16px));padding:0 max(3vw,8px);border-top:1px solid var(--line)}.tabs a{height:50px;padding:0 12px;font-size:15px}html{scroll-padding-top:130px}}
 @media(max-width:380px){.calcbtn span.lbl{display:none}.logo{font-size:20px}}
@@ -59,15 +59,15 @@ nav.top .wrap{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-heig
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:end}
 .hero h1{font-size:min(clamp(32px,4.2vw,52px),8.6vw,7.2svh)}
 .hero{padding-top:clamp(20px,3.5svh,48px)}
-@media(min-width:901px){.hero .wrap{min-height:calc(100svh - 65px - clamp(20px,3.5svh,48px))}.hero .txt{align-self:center;padding-bottom:clamp(16px,3svh,40px)}.scene{max-height:calc(100svh - 110px)}.hero .desc{font-size:min(17px,2.4svh);line-height:1.6;margin-bottom:0}.hero .facts{flex-wrap:nowrap;gap:24px;margin:2.6svh 0 3.2svh}.hero .facts b{font-size:min(26px,3.4svh)}.hero .facts span{font-size:min(14.5px,2.1svh)}.hero .cta{min-height:min(52px,7svh);padding-block:0}}.nw{white-space:nowrap}
+@media(min-width:901px){.hero .wrap{min-height:calc(100svh - 65px - clamp(20px,3.5svh,48px))}.hero .txt{align-self:center;padding-bottom:clamp(16px,3svh,40px)}.scene{max-height:calc(100svh - 110px)}.hero .desc{font-size:min(17px,2.4svh);line-height:1.6;margin-bottom:0}.hero .facts{flex-wrap:nowrap;gap:24px;margin:2.6svh 0 3.2svh}.hero .facts b{font-size:min(26px,3.4svh)}.hero .facts span{font-size:min(14.5px,2.1svh)}.hero .cta{min-height:min(54px,7.2svh);padding-block:min(7px,.9svh)}.hero .cta>span[aria-hidden]{width:min(40px,5.4svh);height:min(40px,5.4svh)}}.nw{white-space:nowrap}span.nw{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;padding:0!important;background:none!important;border:0!important;opacity:1!important}
 .hero .txt{padding-bottom:clamp(24px,4vw,56px)}
 .desc{font-size:18px;line-height:1.8;max-width:none}
 .facts{display:flex;flex-wrap:wrap;gap:10px 30px;margin:22px 0 26px;padding:0;list-style:none}
 .facts li{display:flex;flex-direction:column}
-.facts b{font-family:Mitr,sans-serif;font-size:28px;font-weight:500}
+.facts b{font-family:"Noto Sans Thai",sans-serif;font-size:28px;font-weight:700}
 .facts span{color:var(--muted);font-size:15px}
-.cta{display:inline-flex;align-items:center;gap:10px;background:var(--org);color:#fff;font:500 19px Mitr,sans-serif;text-decoration:none;padding:14px 28px;border-radius:999px;min-height:52px;box-shadow:0 10px 24px -12px rgba(224,78,22,.7)}
-.cta:hover{filter:brightness(1.06)}
+.cta{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--bg);font:700 18px "Noto Sans Thai",sans-serif;text-decoration:none;padding:7px 7px 7px 26px;border-radius:999px;min-height:54px;box-shadow:0 14px 30px -16px color-mix(in srgb,var(--ink) 70%,transparent);transition:transform .25s,box-shadow .25s}.cta>span[aria-hidden]{width:40px;height:40px;border-radius:50%;background:var(--sun);color:#0f1d3a;display:inline-grid!important;place-items:center;font-size:20px;line-height:1;transition:transform .25s}.cta:hover{box-shadow:0 18px 34px -16px color-mix(in srgb,var(--ink) 80%,transparent)}
+
 .scene{width:100%;height:auto;display:block}.hero{overflow:hidden;position:relative}.hero .txt{position:relative;z-index:1}
 
 /* knowledge */
@@ -79,7 +79,7 @@ nav.top .wrap{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-heig
 .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px}
 .flow div{position:relative;padding:18px 26px 18px 20px;background:var(--panel);border:1.5px solid var(--line);border-radius:16px;margin-right:24px}
 .flow div:not(:last-child)::after{content:"";position:absolute;right:-22px;top:50%;border:10px solid transparent;border-left:14px solid var(--org);transform:translateY(-50%)}
-.flow b{font-family:Mitr,sans-serif;font-weight:500;font-size:18px;display:block;margin-bottom:4px}
+.flow b{font-family:"Noto Sans Thai",sans-serif;font-weight:700;font-size:18px;display:block;margin-bottom:4px}
 .flow p{font-size:16px;margin:0;color:var(--muted)}
 .rate3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
 .rcard{background:var(--panel);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;display:flex;flex-direction:column}
@@ -90,22 +90,22 @@ nav.top .wrap{display:flex;align-items:center;gap:0 14px;flex-wrap:wrap;min-heig
 .tiers{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
 .tier{display:grid;grid-template-columns:8em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin-bottom:8px;font-size:15.5px}
 .tier i{display:block;height:22px;border-radius:6px;background:var(--org)}
-.tier b{font-family:Mitr,sans-serif;font-weight:500;text-align:right}
-.gt{font:500 19px Mitr,sans-serif;margin:0 0 12px}
+.tier b{font-family:"Noto Sans Thai",sans-serif;font-weight:700;text-align:right}
+.gt{font:700 19px "Noto Sans Thai",sans-serif;margin:0 0 12px}
 table{border-collapse:collapse;width:100%;font-size:16px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:Mitr,sans-serif;font-weight:500;background:color-mix(in srgb,var(--sun) 30%,var(--panel))}
+th{font-family:"Noto Sans Thai",sans-serif;font-weight:700;background:color-mix(in srgb,var(--sun) 30%,var(--panel))}
 .pv{display:grid;gap:9px}
 .pvr{display:grid;grid-template-columns:10em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:16px}
 .pvr i{display:block;height:16px;border-radius:5px;background:linear-gradient(90deg,#ffd34a,#e04e16)}
-.pvr b{font-family:Mitr,sans-serif;font-weight:500;text-align:right}
+.pvr b{font-family:"Noto Sans Thai",sans-serif;font-weight:700;text-align:right}
 .steps3{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:12px}
 .steps3 li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
-.steps3 li i{width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--org) 16%,var(--panel));display:grid;place-items:center;font-style:normal;font-family:Mitr,sans-serif;color:var(--org);font-size:18px}
+.steps3 li i{width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--org) 16%,var(--panel));display:grid;place-items:center;font-style:normal;font-family:"Noto Sans Thai",sans-serif;font-weight:700;color:var(--org);font-size:18px}
 .cost3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
 .cost3 .c,.fin .c{background:var(--panel);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px}
 .cost3 .c ul{margin:0;padding-left:18px;font-size:16px}
-.price{font:500 clamp(30px,3.6vw,44px) Mitr,sans-serif;color:var(--org);line-height:1.1;margin:4px 0 8px}
+.price{font:700 clamp(30px,3.6vw,44px) "Noto Sans Thai",sans-serif;color:var(--org);line-height:1.1;margin:4px 0 8px}
 .fin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
 .fin .formula{margin:10px 0 0}
 .endcta{background:var(--sky);text-align:center}
@@ -120,15 +120,15 @@ footer p{margin:0 0 .6em}
 .ctop .row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 20px;flex-wrap:wrap;margin-bottom:26px}
 .ctop h1{font-size:clamp(28px,3.8vw,42px);margin:0}
 .ctop p{margin:6px 0 0;color:var(--muted)}
-.ghost{background:color-mix(in srgb,var(--bg) 55%,transparent);border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;font:600 15px "IBM Plex Sans Thai",sans-serif;cursor:pointer}
+.ghost{background:color-mix(in srgb,var(--bg) 55%,transparent);border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;font:600 15px "Noto Sans Thai",sans-serif;cursor:pointer}
 .ghost:hover{background:var(--bg)}
 .tools{display:flex;gap:8px;flex-wrap:wrap}
 .stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0;padding:0}
 .stepper li{position:relative;text-align:center}
 .stepper li:not(:last-child)::after{content:"";position:absolute;top:21px;left:calc(50% + 26px);right:calc(-50% + 26px);height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 18%,transparent)}
 .stepper li.done::after{background:var(--org)}
-.stepper button{background:none;border:0;cursor:pointer;color:var(--ink);font:600 15px "IBM Plex Sans Thai",sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;padding:0 4px;min-height:44px}
-.stepper button i{font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:500 19px Mitr,sans-serif;background:var(--bg);border:3px solid color-mix(in srgb,var(--ink) 18%,transparent);color:var(--muted)}
+.stepper button{background:none;border:0;cursor:pointer;color:var(--ink);font:600 15px "Noto Sans Thai",sans-serif;display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;padding:0 4px;min-height:44px}
+.stepper button i{font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 19px "Noto Sans Thai",sans-serif;background:var(--bg);border:3px solid color-mix(in srgb,var(--ink) 18%,transparent);color:var(--muted)}
 .stepper li.done i{border-color:var(--org);color:var(--org)}
 .stepper li.on i{background:var(--org);border-color:var(--org);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--org) 25%,transparent)}
 .stepper li:not(.on) span{opacity:.75}
@@ -144,9 +144,9 @@ footer p{margin:0 0 .6em}
 .pfoot{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
 .pfoot .hint{color:var(--org);font-size:15px;margin:0;flex:1 1 280px}
 .pfoot .sp{flex:1 1 0}
-.go{background:var(--org);color:#fff;border:0;border-radius:999px;padding:12px 32px;min-height:52px;font:500 19px Mitr,sans-serif;cursor:pointer;margin-left:auto}
+.go{background:var(--org);color:#fff;border:0;border-radius:999px;padding:12px 32px;min-height:52px;font:700 19px "Noto Sans Thai",sans-serif;cursor:pointer;margin-left:auto}
 .go:hover{filter:brightness(1.07)}
-.bk{background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:10px 22px;min-height:52px;font:600 16px "IBM Plex Sans Thai",sans-serif;cursor:pointer}
+.bk{background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:999px;padding:10px 22px;min-height:52px;font:600 16px "Noto Sans Thai",sans-serif;cursor:pointer}
 .err{color:var(--org);font-weight:600;margin:14px 0 0}
 .tiny{font-size:14px;color:var(--muted)}
 
@@ -155,7 +155,7 @@ footer p{margin:0 0 .6em}
 .types{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
 .tcard{position:relative;display:flex;flex-direction:column;gap:3px;padding:16px 18px;border:2px solid var(--line);border-radius:16px;cursor:pointer;background:var(--panel)}
 .tcard input{position:absolute;opacity:0;pointer-events:none}
-.tcard .tn{font-family:Mitr,sans-serif;color:var(--org);font-size:15px}
+.tcard .tn{font-family:"Noto Sans Thai",sans-serif;font-weight:700;color:var(--org);font-size:15px}
 .tcard b{font-size:17px;line-height:1.35}
 .tcard small{color:var(--muted);font-size:14.5px;line-height:1.5}
 .tcard:hover{border-color:color-mix(in srgb,var(--org) 50%,var(--line))}
@@ -181,7 +181,7 @@ footer p{margin:0 0 .6em}
 .loc{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
 label.f{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:16px}
 .req{color:var(--org)}
-input,select{font:16px "IBM Plex Sans Thai",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;min-height:48px;width:100%}
+input,select{font:16px "Noto Sans Thai",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;min-height:48px;width:100%}
 input:hover,select:hover{border-color:color-mix(in srgb,var(--ink) 35%,var(--line))}
 input:focus,select:focus{border-color:var(--org);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--org) 22%,transparent)}
 .pvnote{font-size:15px;color:var(--muted);margin:12px 0 0;background:var(--soft);padding:10px 14px;border-radius:12px;max-width:none}
@@ -198,45 +198,45 @@ input:focus,select:focus{border-color:var(--org);outline:none;box-shadow:0 0 0 3
 .tr input{text-align:right;padding-inline:10px}
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .app{background:var(--soft);border-radius:16px;padding:16px;display:grid;gap:10px;align-content:start}
-.app b{font:500 18px Mitr,sans-serif}
+.app b{font:700 18px "Noto Sans Thai",sans-serif}
 .app .row{display:grid;grid-template-columns:minmax(0,1fr) 96px 3.6em;gap:8px;align-items:center;font-size:15.5px}
 .app .row em{font-style:normal;color:var(--muted)}
 .app input{text-align:right}
 
 /* results */
 .verdict{background:linear-gradient(135deg,color-mix(in srgb,var(--sun) 30%,var(--panel)),var(--panel));border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);margin-bottom:22px}
-.verdict .tag{display:inline-block;font:500 15px Mitr,sans-serif;background:var(--org);color:#fff;border-radius:999px;padding:3px 14px;margin-bottom:10px}
+.verdict .tag{display:inline-block;font:700 15px "Noto Sans Thai",sans-serif;background:var(--org);color:#fff;border-radius:999px;padding:3px 14px;margin-bottom:10px}
 .verdict .tag.no{background:var(--muted)}
 .verdict h3{font-size:clamp(24px,3vw,34px);line-height:1.2;margin-bottom:8px}
 .verdict .meta{color:var(--muted);font-size:15px;margin:0 0 18px;max-width:none}
 .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .big div{background:var(--panel);border-radius:14px;padding:12px 16px;display:flex;flex-direction:column}
-.big b{font:500 clamp(24px,3vw,36px) Mitr,sans-serif;color:var(--org);line-height:1.15}
+.big b{font:700 clamp(24px,3vw,36px) "Noto Sans Thai",sans-serif;color:var(--org);line-height:1.15}
 .big span{font-size:14.5px;color:var(--muted)}
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .opt{border:2px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
 .opt.best{border-color:var(--org)}
-.opt h4{margin:0;padding:14px 20px;background:var(--sun);color:#0f1d3a;font:500 19px Mitr,sans-serif;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
-.opt h4 small{font:600 13.5px "IBM Plex Sans Thai",sans-serif;background:#0f1d3a;color:#fff;border-radius:999px;padding:2px 12px}
+.opt h4{margin:0;padding:14px 20px;background:var(--sun);color:#0f1d3a;font:700 19px "Noto Sans Thai",sans-serif;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.opt h4 small{font:600 13.5px "Noto Sans Thai",sans-serif;background:#0f1d3a;color:#fff;border-radius:999px;padding:2px 12px}
 .opt dl{margin:0;padding:6px 20px 14px}
 .opt dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
 .opt dl div:last-child{border:0}
 .opt dt{font-size:16px;flex:1 1 0}
 .opt dt small{display:block;color:var(--org);font-size:13.5px}
-.opt dd{margin:0;font:500 20px Mitr,sans-serif;text-align:right;white-space:nowrap;flex:none}
-.opt dd span{font:400 14.5px "IBM Plex Sans Thai",sans-serif;color:var(--muted);margin-left:5px}
+.opt dd{margin:0;font:700 20px "Noto Sans Thai",sans-serif;text-align:right;white-space:nowrap;flex:none}
+.opt dd span{font:400 14.5px "Noto Sans Thai",sans-serif;color:var(--muted);margin-left:5px}
 .opt dd.k{color:var(--org)}
 .advice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 .advice .main{grid-column:1/-1;background:color-mix(in srgb,var(--sun) 20%,var(--panel));border-radius:18px;padding:18px 22px}
 .advice .box{border:1.5px solid var(--line);border-radius:18px;padding:18px 22px}
-.advice h4{font:500 19px Mitr,sans-serif;margin:0 0 8px}
+.advice h4{font:700 19px "Noto Sans Thai",sans-serif;margin:0 0 8px}
 .advice ul{margin:0;padding-left:20px;font-size:16px}
 .advice li{margin-bottom:6px}
 .advice p{font-size:16.5px;margin:0;max-width:none}
 .chart h3{margin-bottom:2px}
 .chart .cap{font-size:15px;color:var(--muted);margin:0 0 10px}
 #day{width:100%;display:block}
-#day text{font:13px "IBM Plex Sans Thai",sans-serif;fill:var(--muted)}
+#day text{font:13px "Noto Sans Thai",sans-serif;fill:var(--muted)}
 #day .lb{font-weight:600;font-size:14px}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 28px}
 .mrow{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px;align-items:center;margin-bottom:8px;font-size:14px}
@@ -244,7 +244,7 @@ input:focus,select:focus{border-color:var(--org);outline:none;box-shadow:0 0 0 3
 .mbars i{display:block;height:8px;border-radius:4px}
 .key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14.5px;margin:0 0 14px;color:var(--muted)}
 .key>span::before{content:"";display:inline-block;width:14px;height:9px;border-radius:3px;background:var(--c);margin-right:6px}
-details.as summary{cursor:pointer;font:500 20px Mitr,sans-serif;min-height:44px;display:flex;align-items:center;justify-content:space-between;list-style:none}details.as summary::-webkit-details-marker{display:none}details.as summary::after{content:"+";font-size:28px;color:var(--org)}details.as[open] summary::after{content:"−"}
+details.as summary{cursor:pointer;font:700 20px "Noto Sans Thai",sans-serif;min-height:44px;display:flex;align-items:center;justify-content:space-between;list-style:none}details.as summary::-webkit-details-marker{display:none}details.as summary::after{content:"+";font-size:28px;color:var(--org)}details.as[open] summary::after{content:"−"}
 .agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:16px}
 .agrid label{font-size:15.5px;font-weight:600;display:flex;flex-direction:column;gap:5px}
 .agrid label small{font-weight:400;color:var(--muted);font-size:14px}
@@ -337,7 +337,7 @@ payback period, return (ROI/IRR) and the money you save.</p>
    <rect x="500" y="330" width="34" height="22" rx="3" fill="#f4f4f4" stroke="#7d8aa0" stroke-width="2"/><rect x="505" y="326" width="6" height="5" fill="#e04e16"/><rect x="522" y="326" width="6" height="5" fill="#2b5bbf"/>
    <rect x="96" y="290" width="10" height="56" fill="#7a4a2a"/><circle cx="101" cy="280" r="30" fill="light-dark(#5aa83c,#2e5f2a)"/><circle cx="90" cy="270" r="10" fill="light-dark(#79c456,#3c7436)"/>
    <g id="field" mask="url(#fieldMask)"></g>
-   <g font-family="IBM Plex Sans Thai,sans-serif" font-size="14" font-weight="600" fill="light-dark(#0f1d3a,#f1f5ff)">
+   <g font-family="Noto Sans Thai,sans-serif" font-size="14" font-weight="600" fill="light-dark(#0f1d3a,#f1f5ff)">
     <text x="300" y="150" text-anchor="middle" class="th">แผงโซลาร์เซลล์</text><text x="300" y="150" text-anchor="middle" class="en">Solar panels</text>
     <text x="540" y="282" class="th">อินเวอร์เตอร์</text><text x="540" y="282" class="en">Inverter</text>
     <text x="540" y="348" class="th">แบตเตอรี่</text><text x="540" y="348" class="en">Battery</text>
@@ -349,11 +349,8 @@ payback period, return (ROI/IRR) and the money you save.</p>
 <section class="band alt" id="why">
  <div class="wrap k2">
   <div>
-   <h2><span class="th">โซลาร์เซลล์ช่วยให้ผลิตไฟฟ้าใช้เองได้</span><span class="en">Solar cells let you make your own power</span></h2>
-   <p class="th">แทนที่จะจ่ายค่าไฟให้การไฟฟ้าทุกหน่วย ไฟที่ผลิตจากหลังคาบ้านจะถูกใช้ก่อนในช่วงกลางวัน ส่วนที่เหลือสามารถขายคืนให้การไฟฟ้าได้ผ่านนโยบาย Net Metering</p>
-   <p class="en">Instead of buying every unit from the utility, power from your roof is used first during the day, and any surplus can be sold back to the utility through the Net Metering policy.</p>
-   <p class="th">โดยทั่วไปลดค่าไฟได้ 30–80% ขึ้นอยู่กับปัจจัยด้านขวา ซึ่งเป็นข้อมูลที่เครื่องคำนวณนี้ขอจากคุณ</p>
-   <p class="en">It typically cuts bills by 30–80%, depending on the factors listed here, which is exactly what the calculator asks you for.</p>
+   <h2><span class="th">โซลาร์เซลล์ช่วยให้ผลิตไฟฟ้าใช้เองได้</span><span class="en">Solar lets you make your own power</span></h2>
+   <p class="th">ไฟจากหลังคาถูกใช้ก่อนในช่วงกลางวัน ส่วนที่เหลือขายคืนการไฟฟ้าได้ โดยทั่วไปลดค่าไฟได้ 30–80% ขึ้นอยู่กับ 3 เรื่องนี้</p><p class="en">Power from your roof is used first during the day, and the surplus can be sold back. Bills usually drop 30–80%, depending on these three things.</p>
   </div>
   <ul class="check" id="checks"></ul>
  </div>
@@ -361,41 +358,18 @@ payback period, return (ROI/IRR) and the money you save.</p>
 
 <section class="band" id="tariff">
  <div class="wrap">
-  <h2><span class="th">ค่าไฟฟ้าแบ่งการคำนวณได้ 3 แบบ</span><span class="en">Electricity bills are calculated in 3 ways</span></h2>
-  <p class="th">ทุกแบบคิดค่า Ft (ค่าปรับตามต้นทุนเชื้อเพลิงในการผลิตไฟฟ้า) จากหน่วยที่ใช้ทั้งหมด และบวกภาษีมูลค่าเพิ่ม 7%</p>
-  <p class="en">All three charge Ft (the fuel adjustment charge, based on the cost of generating electricity) on every unit used, plus 7% VAT.</p>
+  <h2><span class="th">ค่าไฟฟ้าคิดได้ 3 แบบ</span><span class="en">Three ways bills are charged</span></h2>
+  <p class="th">ดูแบบของคุณได้จากใบแจ้งค่าไฟ เครื่องคำนวณรองรับครบทั้ง 3 แบบ</p><p class="en">Your bill shows which one you are on. The calculator handles all three.</p>
   <div class="rate3">
    <div class="rcard"><h3>Normal Rate</h3>
-    <div class="for th">เหมาะสำหรับ: ผู้ใช้ไฟฟ้าทั่วไป เช่น บ้านพักอาศัย ร้านค้า</div><div class="for en">Suits: general users such as homes and shops</div>
-    <ul class="th"><li>คิดตามหน่วยที่ใช้ แบบอัตราก้าวหน้า (ใช้มากขึ้น ราคาต่อหน่วยสูงขึ้น)</li><li>ค่าบริการรายเดือน</li><li>ค่า Ft</li><li>VAT 7%</li></ul>
-    <ul class="en"><li>Charged per unit on a progressive scale (the more you use, the higher the price per unit)</li><li>Monthly service charge</li><li>Ft charge</li><li>7% VAT</li></ul>
-    <div class="formula th">ค่าไฟฟ้า = (หน่วยที่ใช้ × อัตราค่าไฟ) + ค่าบริการ + (หน่วยที่ใช้ × ค่า Ft) + VAT 7%</div>
-    <div class="formula en">Bill = (units × rate) + service charge + (units × Ft) + 7% VAT</div></div>
+    <div class="for th"><i>เหมาะสำหรับ</i>บ้านพักอาศัย ร้านค้า</div><div class="for en"><i>Suits</i>Homes and shops</div>
+    <p class="th">คิดตามหน่วยแบบขั้นบันได ยิ่งใช้มาก ราคาต่อหน่วยยิ่งสูง</p><p class="en">Progressive: the more you use, the more each unit costs.</p></div>
    <div class="rcard"><h3>Time of Use (TOU)</h3>
-    <div class="for th">เหมาะสำหรับ: ธุรกิจ โรงงาน หรืออาคารที่ใช้ไฟมากในช่วงนอกพีค</div><div class="for en">Suits: businesses, factories or buildings that use most power off-peak</div>
-    <ul class="th"><li>อัตราช่วงพีค (Peak) สูงกว่าช่วงนอกพีค (Off-Peak)</li><li>วันหยุด (Holiday) คิดอัตรานอกพีค</li><li>ค่า Ft คำนวณจากหน่วยที่ใช้ทั้งหมด</li><li>VAT 7%</li></ul>
-    <ul class="en"><li>Peak rate is higher than the off-peak rate</li><li>Holidays are charged at the off-peak rate</li><li>Ft is charged on all units used</li><li>7% VAT</li></ul>
-    <div class="formula th">ค่าไฟฟ้า = (หน่วยพีค × อัตราพีค) + (หน่วยนอกพีค × อัตรานอกพีค) + ค่าบริการ + (หน่วยทั้งหมด × ค่า Ft) + VAT 7%</div>
-    <div class="formula en">Bill = (peak units × peak rate) + (off-peak units × off-peak rate) + service charge + (all units × Ft) + 7% VAT</div></div>
+    <div class="for th"><i>เหมาะสำหรับ</i>ธุรกิจที่ใช้ไฟนอกเวลาพีค</div><div class="for en"><i>Suits</i>Businesses using power off-peak</div>
+    <p class="th">ช่วงพีคแพงกว่าช่วงนอกพีค วันหยุดคิดราคานอกพีค</p><p class="en">Peak costs more than off-peak. Holidays are charged off-peak.</p></div>
    <div class="rcard"><h3>Time of Day (TOD)</h3>
-    <div class="for th">เหมาะสำหรับ: โรงงานอุตสาหกรรม หรือองค์กรที่ใช้ไฟสูง</div><div class="for en">Suits: industrial plants and other heavy users</div>
-    <ul class="th"><li>On-Peak คือช่วงที่ค่าไฟแพง (เช่น 9:00–22:00)</li><li>Off-Peak คือช่วงที่ค่าไฟถูก (เช่น 22:00–9:00)</li><li>อัตราค่าไฟแตกต่างกันตามฤดูกาล ฤดูร้อนแพงกว่าฤดูอื่น</li><li>ค่า Ft คำนวณจากหน่วยที่ใช้ทั้งหมด และ VAT 7%</li></ul>
-    <ul class="en"><li>On-peak is the expensive period (e.g. 9:00–22:00)</li><li>Off-peak is the cheap period (e.g. 22:00–9:00)</li><li>Rates vary by season; summer costs more</li><li>Ft is charged on all units, plus 7% VAT</li></ul>
-    <div class="formula th">ค่าไฟฟ้า = (หน่วยพีค × อัตราพีค) + (หน่วย Partial × อัตรา Partial) + (หน่วยนอกพีค × อัตรานอกพีค) + ค่าบริการ + (หน่วยทั้งหมด × ค่า Ft) + VAT 7%</div>
-    <div class="formula en">Bill = (peak units × peak rate) + (partial units × partial rate) + (off-peak units × off-peak rate) + service charge + (all units × Ft) + 7% VAT</div></div>
-  </div>
-  <div class="tiers">
-   <div>
-    <div class="gt"><span class="th">อัตราก้าวหน้า บ้านอยู่อาศัยประเภท 1.2 (บาท/หน่วย)</span><span class="en">Progressive rate, residential type 1.2 (baht/unit)</span></div>
-    <div class="tier"><span><span class="th">หน่วยที่</span><span class="en">Units</span> 1–150</span><i style="width:73%"></i><b>3.2484</b></div>
-    <div class="tier"><span><span class="th">หน่วยที่</span><span class="en">Units</span> 151–400</span><i style="width:95%"></i><b>4.2218</b></div>
-    <div class="tier"><span><span class="th">หน่วยที่ 401 ขึ้นไป</span><span class="en">Units 401+</span></span><i style="width:100%"></i><b>4.4217</b></div>
-    <p class="tiny th">ไม่รวมค่า Ft และ VAT ช่วงหน่วยแพงสุดคือส่วนที่ไฟจากโซลาร์เซลล์เข้าไปแทนก่อน</p>
-    <p class="tiny en">Excluding Ft and VAT. Solar power replaces the most expensive units first.</p>
-   </div>
-   <div class="scroll"><table>
-    <thead><tr><th><span class="th">ข้อมูล</span><span class="en">Input</span></th><th><span class="th">ความหมาย</span><span class="en">Meaning</span></th></tr></thead>
-    <tbody id="varRows"></tbody></table></div>
+    <div class="for th"><i>เหมาะสำหรับ</i>โรงงานและผู้ใช้ไฟสูง</div><div class="for en"><i>Suits</i>Factories and heavy users</div>
+    <p class="th">แยก 3 ช่วงเวลา และฤดูร้อนแพงกว่าฤดูอื่น</p><p class="en">Three time bands, and summer costs more.</p></div>
   </div>
  </div>
 </section>
@@ -403,48 +377,36 @@ payback period, return (ROI/IRR) and the money you save.</p>
 <section class="band alt" id="potential">
  <div class="wrap k2">
   <div>
-   <h2><span class="th">วัดศักยภาพแสงอาทิตย์ด้วย Global Solar Atlas</span><span class="en">Measure solar potential with Global Solar Atlas</span></h2>
-   <p class="th">ค่า PVOUT บอกว่าแผงขนาด 1 kWp ในพื้นที่นั้นผลิตไฟได้กี่หน่วยต่อปี เครื่องคำนวณใช้ค่าประมาณรายภูมิภาคให้อัตโนมัติ หากต้องการความแม่นยำ ให้หาค่าจากตำแหน่งบ้านของคุณแล้วกรอกในขั้นตอนที่ 2</p>
-   <p class="en">PVOUT tells you how many units a 1 kWp panel produces per year at a location. The calculator uses a regional estimate automatically; for more accuracy, look up your home's value and enter it in step 2.</p>
-   <ol class="steps3">
-    <li><i>1</i><span><span class="th">เปิดเว็บไซต์</span><span class="en">Open</span> <a href="https://globalsolaratlas.info/map" target="_blank" rel="noopener">globalsolaratlas.info</a></span></li>
-    <li><i>2</i><span class="th">ค้นหาตำแหน่งที่อยู่ (Search location) แล้วอ่านค่า PVOUT ในพื้นที่ของคุณ</span><span class="en">Search your location and read the PVOUT value for your area</span></li>
-    <li><i>3</i><span class="th">นำตัวเลขมากรอกในช่อง “ค่า PVOUT” เพื่อให้คำนวณได้แม่นยำ</span><span class="en">Enter that number in the “PVOUT” field for a more accurate result</span></li>
-   </ol>
+   <h2><span class="th">แสงแดดในแต่ละภาค</span><span class="en">Sunlight by region</span></h2>
+   <p class="th">เครื่องคำนวณประมาณแสงแดด (PVOUT) จากจังหวัดของคุณให้อัตโนมัติ ถ้าอยากได้ค่าแม่นยำ ดูได้จาก <a href="https://globalsolaratlas.info/map" target="_blank" rel="noopener">Global Solar Atlas</a></p>
+   <p class="en">The calculator estimates sunlight (PVOUT) from your province automatically. For an exact value, check <a href="https://globalsolaratlas.info/map" target="_blank" rel="noopener">Global Solar Atlas</a>.</p>
   </div>
   <div>
    <div class="gt"><span class="th">ค่า PVOUT โดยประมาณ (kWh/kWp/ปี)</span><span class="en">Approximate PVOUT (kWh/kWp/year)</span></div>
    <div class="pv" id="pvBars"></div>
-   <p class="tiny th" style="margin-top:12px">ค่าประมาณรายภูมิภาคที่เครื่องคำนวณใช้ อ้างอิงช่วงค่าจากแผนที่ Global Solar Atlas</p>
-   <p class="tiny en" style="margin-top:12px">Regional estimates the calculator uses, based on the ranges shown on the Global Solar Atlas map</p>
   </div>
  </div>
 </section>
 
 <section class="band" id="cost">
  <div class="wrap">
-  <h2><span class="th">ต้นทุนการติดตั้งโซลาร์เซลล์</span><span class="en">Cost of a solar installation</span></h2>
-  <div class="cost3">
-   <div class="c"><h3><span class="th">ต้นทุนขึ้นอยู่กับ</span><span class="en">Cost depends on</span></h3>
-    <ul class="th"><li>แผงโซลาร์เซลล์ (ประเภทและประสิทธิภาพ)</li><li>อินเวอร์เตอร์ (แปลงไฟฟ้า)</li><li>แบตเตอรี่ (เก็บไฟฟ้าส่วนเกิน)</li></ul>
-    <ul class="en"><li>Solar panels (type and efficiency)</li><li>Inverter (converts the power)</li><li>Battery (stores surplus power)</li></ul></div>
-   <div class="c"><h3><span class="th">ปัจจัยที่มีผล</span><span class="en">What affects it</span></h3>
-    <ul class="th"><li>ขนาดระบบ</li><li>คุณภาพอุปกรณ์</li><li>ความยากง่ายในการติดตั้ง</li></ul>
-    <ul class="en"><li>System size</li><li>Equipment quality</li><li>How difficult the installation is</li></ul></div>
-   <div class="c"><h3><span class="th">ต้นทุนเฉลี่ย ระบบ 3 kW</span><span class="en">Average cost, 3 kW system</span></h3><div class="price"><span class="th">70,000–120,000 บาท</span><span class="en">70,000–120,000 THB</span></div><p class="tiny th" style="margin:0">ระบบที่มีแบตเตอรี่ ต้นทุนสูงขึ้น</p><p class="tiny en" style="margin:0">Systems with a battery cost more</p></div>
+  <h2><span class="th">ต้นทุนการติดตั้ง</span><span class="en">Installation cost</span></h2>
+  <div class="cost2">
+   <div class="c"><h3><span class="th">ระบบ 3 kW โดยเฉลี่ย</span><span class="en">Average 3 kW system</span></h3><div class="price"><span class="th">70,000–120,000 บาท</span><span class="en">70,000–120,000 THB</span></div><p class="tiny th">ระบบที่มีแบตเตอรี่ราคาสูงขึ้น</p><p class="tiny en">Systems with a battery cost more</p></div>
+   <div class="c"><h3><span class="th">ราคาขึ้นอยู่กับ</span><span class="en">Price depends on</span></h3>
+    <ul class="th"><li>ขนาดระบบ</li><li>คุณภาพแผงและอินเวอร์เตอร์</li><li>แบตเตอรี่ (ถ้ามี)</li><li>ความยากง่ายในการติดตั้ง</li></ul>
+    <ul class="en"><li>System size</li><li>Panel and inverter quality</li><li>A battery, if any</li><li>How hard the install is</li></ul></div>
   </div>
  </div>
 </section>
 
 <section class="band alt" id="method">
  <div class="wrap">
-  <h2><span class="th">เว็บไซต์นี้คำนวณอย่างไร</span><span class="en">How this website calculates</span></h2>
+  <h2><span class="th">คำนวณอย่างไร</span><span class="en">How it works</span></h2>
   <div class="flow" id="flow"></div>
   <div class="fin">
-   <div class="c"><h3>Payback Period</h3><p class="th">ระยะเวลาคืนทุนจากการลงทุนในโซลาร์เซลล์</p><p class="en">How long the solar investment takes to pay for itself</p>
-    <div class="formula th">Payback Period = เงินลงทุน ÷ การประหยัดค่าไฟฟ้าต่อปี</div><div class="formula en">Payback Period = investment ÷ yearly bill savings</div></div>
-   <div class="c"><h3>IRR (Internal Rate of Return)</h3><p class="th">อัตราผลตอบแทนที่ทำให้มูลค่าปัจจุบันของเงินที่ประหยัดได้ตลอด 25 ปี เท่ากับต้นทุนการลงทุน ใช้ประเมินความคุ้มค่าของการลงทุน</p><p class="en">The rate of return at which the present value of 25 years of savings equals the investment. Used to judge whether the investment is worth it.</p>
-    <div class="formula th">ถ้า IRR มากกว่าต้นทุนเงินกู้ แปลว่าคุ้มค่า</div><div class="formula en">If IRR is higher than your loan interest rate, it's worth it</div></div>
+   <div class="c"><h3>Payback Period</h3><p class="th">เงินลงทุน ÷ เงินที่ประหยัดได้ต่อปี = จำนวนปีที่คืนทุน</p><p class="en">Investment ÷ yearly savings = years to pay back</p></div>
+   <div class="c"><h3>IRR</h3><p class="th">ถ้า IRR สูงกว่าดอกเบี้ยเงินกู้ แปลว่าคุ้มค่า</p><p class="en">If IRR beats your loan interest rate, it is worth it</p></div>
   </div>
  </div>
 </section>
@@ -472,6 +434,15 @@ payback period, return (ROI/IRR) and the money you save.</p>
  </div>
 
  <div class="cmain" id="calc"><div class="wrap">
+  <div class="upl" id="upl" hidden>
+   <div class="uhead">
+    <svg class="uic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.5V8h4.5M8 12h8M8 15.5h8M8 19h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="utxt"><b><span class="th">มีใบแจ้งค่าไฟ? ถ่ายรูปแล้วอัปโหลด เดี๋ยวเรากรอกให้</span><span class="en">Have your bill? Upload a photo and we'll fill it in</span></b>
+     <small><span class="th">อ่านประเภทอัตรา ที่อยู่ หน่วยที่ใช้ และยอดเงินให้อัตโนมัติ อัปโหลดได้หลายเดือนพร้อมกัน ทุกช่องแก้ไขได้ถ้าอ่านผิด</span><span class="en">Reads your tariff, address, units and amount automatically. Upload several months at once. Every field stays editable in case something is misread.</span></small></div>
+    <label class="ubtn"><input type="file" id="uplIn" accept="image/*" multiple><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="th">อัปโหลดรูปบิล</span><span class="en">Upload bill photo</span></label>
+   </div>
+   <div class="ust" id="ust" aria-live="polite" hidden></div>
+  </div>
 
   <section class="pane" id="p1"><div class="card">
    <div class="s1">
@@ -574,7 +545,7 @@ payback period, return (ROI/IRR) and the money you save.</p>
 
 <footer class="band">
  <div class="wrap">
-  <div><p><b style="font-family:Mitr,sans-serif;font-size:20px;font-weight:500"><span class="th">คุ้มแดด</span><span class="en">KumDaet</span></b></p><p class="th">ผลลัพธ์เป็นการประมาณการเบื้องต้นเพื่อช่วยตัดสินใจ ก่อนติดตั้งจริงควรให้ผู้ติดตั้งสำรวจหลังคาและออกแบบระบบ</p><p class="en">Results are first estimates to help you decide. Before installing, have an installer survey your roof and design the system.</p></div>
+  <div><p><b style="font-family:"Noto Sans Thai",sans-serif;font-size:20px;font-weight:700"><span class="th">คุ้มแดด</span><span class="en">KumDaet</span></b></p><p class="th">ผลลัพธ์เป็นการประมาณการเบื้องต้นเพื่อช่วยตัดสินใจ ก่อนติดตั้งจริงควรให้ผู้ติดตั้งสำรวจหลังคาและออกแบบระบบ</p><p class="en">Results are first estimates to help you decide. Before installing, have an installer survey your roof and design the system.</p></div>
   <div><p class="th">อัตราค่าไฟอ้างอิงโครงสร้างอัตราค่าไฟฟ้าของการไฟฟ้า (ไม่รวมค่าความต้องการพลังไฟฟ้าของกิจการขนาดกลางและใหญ่) ค่า Ft และราคาต่าง ๆ แก้ไขได้ในส่วนสมมติฐาน</p><p class="en">Tariffs follow the Thai utility rate structure (demand charges for medium and large businesses are not included). Ft and prices can be edited under Assumptions.</p><p><span class="th">ข้อมูลแสงแดด:</span><span class="en">Sunlight data:</span> <a href="https://globalsolaratlas.info" target="_blank" rel="noopener">Global Solar Atlas</a></p></div>
  </div>
 </footer>
@@ -639,8 +610,7 @@ let A={ft:.1572,summ:5}, R=null;
 
 const tick='<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="var(--sun)"/><path d="M7.5 13.5l3.5 3.5 7.5-8" fill="none" stroke="#0f1d3a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 $('checks').innerHTML=[[['ค่าไฟปัจจุบัน','Your current bill'],['ยิ่งใช้ไฟมาก ราคาต่อหน่วยยิ่งสูง ไฟที่ผลิตเองจึงยิ่งคุ้ม','The more you use, the higher the price per unit, so self-made power pays off more']],[['ขนาดและประเภทของแผงโซลาร์เซลล์','Panel size and type'],['กำหนดปริมาณไฟที่ผลิตได้และต้นทุนการติดตั้ง','Sets how much power you make and what it costs']],[['ปริมาณแสงแดดในพื้นที่','Sunlight in your area'],['วัดเป็นค่า PVOUT (kWh ต่อ kWp ต่อปี) ของแต่ละจังหวัด','Measured as PVOUT (kWh per kWp per year) for each province']]].map(([h,d])=>`<li>${tick}<div><b>${B(...h)}</b><br><span class="tiny">${B(...d)}</span></div></li>`).join('');
-$('varRows').innerHTML=[[['ปริมาณการใช้ไฟฟ้า (kWh/เดือน)','Electricity use (kWh/month)'],['จำนวนหน่วยไฟฟ้าที่ใช้','Number of units used']],[['อัตราค่าไฟฟ้า (บาท/หน่วย)','Rate (baht/unit)'],['ค่าไฟต่อหน่วยขึ้นอยู่กับระดับการใช้ไฟ','Price per unit depends on how much you use']],[['การใช้ไฟช่วง Peak และ Off-Peak','Peak and off-peak use'],['แยกจำนวนหน่วยที่ใช้ในแต่ละช่วง','Units used in each period']],[['TOU','TOU'],['แยกอัตราค่าไฟตามช่วงเวลา พีคและนอกพีค','Rates split by time: peak and off-peak']],[['TOD','TOD'],['แยกอัตราค่าไฟตามฤดูกาล ฤดูร้อนแพงกว่าปกติ','Rates split by season: summer costs more']],[['ค่า Ft','Ft'],['ค่าปรับตามต้นทุนการผลิตไฟฟ้า','Adjustment for the cost of generating power']]].map(([a,b])=>`<tr><td>${B(...a)}</td><td>${B(...b)}</td></tr>`).join('');
-$('flow').innerHTML=[[['รับข้อมูลจากผู้ใช้','Take your inputs'],['ประเภทผู้ใช้ไฟฟ้า พื้นที่อยู่อาศัย ค่าไฟฟ้าและหน่วยการใช้ไฟฟ้าในแต่ละเดือน','User type, location, and monthly bills and units']],[['คำนวณการใช้ไฟและแสงแดด','Work out use and sunlight'],['หาปริมาณไฟฟ้าที่ใช้ในช่วงกลางวัน และระดับพลังงานแสงอาทิตย์ในพื้นที่นั้น','Daytime power use and the solar energy level in your area']],[['ให้ผลลัพธ์','Give results'],['ค่าใช้จ่ายและขนาดระบบ ค่าไฟต่อปีหลังติดตั้ง ระยะเวลาคืนทุน และอัตราผลตอบแทนภายใน','System cost and size, yearly bill after solar, payback period and IRR']]].map(([h,d])=>`<div><b>${B(...h)}</b><p>${B(...d)}</p></div>`).join('');
+$('flow').innerHTML=[[['กรอกข้อมูล','Enter your details'],['ประเภทผู้ใช้ไฟ ที่อยู่ และค่าไฟแต่ละเดือน','Your tariff, location and monthly bills']],[['เราคำนวณให้','We work it out'],['ไฟที่ใช้ช่วงกลางวันและแสงแดดในพื้นที่','Your daytime use and local sunlight']],[['ดูผลลัพธ์','See the results'],['ขนาดระบบ ราคา เงินที่ประหยัด และระยะคืนทุน','System size, cost, savings and payback']]].map(([h,d])=>`<div><b>${B(...h)}</b><p>${B(...d)}</p></div>`).join('');
 $('billMock').innerHTML=`<div class="top"><span>${B('ใบแจ้งค่าไฟฟ้า','Electricity bill')}</span><span>02/67</span></div>`+[['#e04e16','ประเภท (Type)','Type','1.2'],['#c2185b','จำนวนหน่วย (kWh)','Units (kWh)','573'],['#1d4fb8','ค่าพลังงานไฟฟ้า','Energy charge','2,307.66'],['#c48a00','ค่าบริการ','Service charge','24.62'],['#0d8a8a','ค่า Ft 0.3972 บาท/หน่วย','Ft 0.3972 baht/unit','227.60'],['','รวมก่อนภาษี','Subtotal','2,559.88'],['#2e9e6b','ภาษีมูลค่าเพิ่ม 7%','VAT 7%','179.19']].map(([c,a,b,v])=>`<div class="r${c?' hl':''}"${c?` style="--c:${c}"`:''}><span>${B(a,b)}</span><em>${v}</em></div>`).join('')+`<div class="r tot"><span>${B('รวมเงินที่ต้องชำระ','Amount due')}</span><em>2,739.07</em></div>`;
 const mrow=(p,uth,uen)=>M.map((m,i)=>`<label class="mf"><span>${B(m,ME[i])}</span><span class="in"><input id="${p}${i}" inputmode="decimal" placeholder="0"><em>${B(uth,uen)}</em></span></label>`).join('');
 $('billGrid').innerHTML=mrow('b','บาท','THB');
@@ -925,7 +895,7 @@ hot?.ready?hot.ready(start):start(hot?.data??null);
 
 <script>
 {
-const W=["อัตราผลตอบแทนภายใน", "ใบแจ้งค่าไฟฟ้า", "เงินที่ประหยัดได้", "ภาษีมูลค่าเพิ่ม", "พลังงานแสงอาทิตย์", "เครื่องปรับอากาศ", "เครื่องใช้ไฟฟ้า", "ระยะเวลาคืนทุน", "กิโลวัตต์ชั่วโมง", "ใบแจ้งค่าไฟ", "บ้านพักอาศัย", "พลังงานไฟฟ้า", "ความเป็นจริง", "โซลาร์เซลล์", "แสวงหากำไร", "ให้เช่าพัก", "อินเวอร์เตอร์", "เครื่องคำนวณ", "ความต้องการ", "แต่ละเดือน", "แต่ละช่วง", "อยู่อาศัย", "กิโลวัตต์", "แสงอาทิตย์", "มูลค่าเพิ่ม", "พลังไฟฟ้า", "แบตเตอรี่", "การใช้ไฟฟ้า", "ทาวน์เฮาส์", "ผลตอบแทน", "เบราว์เซอร์", "ก่อนติดตั้ง", "หลังติดตั้ง", "เปลี่ยนใหม่", "ผลิตไฟฟ้า", "เชื้อเพลิง", "ไม่มีแดด", "อัตราปกติ", "หน่วยที่ใช้", "ค่าบริการ", "การไฟฟ้า", "ขนาดกลาง", "ขนาดใหญ่", "ขนาดเล็ก", "ตัดสินใจ", "ช่วงเวลา", "ความนิยม", "ก้าวหน้า", "ครบถ้วน", "แม่นยำ", "ประหยัด", "ค่าไฟฟ้า", "การใช้ไฟ", "ระยะเวลา", "คืนทุน", "ลงทุน", "ต้นทุน", "คุ้มค่า", "พื้นที่", "กลางวัน", "กลางคืน", "แค่ไหน", "ใช้เอง", "ภูมิภาค", "ตำแหน่ง", "หลังคา", "ฤดูร้อน", "ฤดูกาล", "ฤดูอื่น", "นอกพีค", "บันทึก", "ปริมาณ", "แสงแดด", "หรือไม่", "ได้รับ", "ข้อมูล", "ติดตั้ง", "ร้านค้า", "วันหยุด", "ไฟฟ้า", "ค่าไฟ", "บาท/หน่วย", "บาท/เดือน", "ชั่วคราว", "แพงกว่า", "ถูกกว่า", "มากขึ้น", "ย้อนหลัง", "เว้นว่าง", "เก็บไว้", "ใช้ไฟ", "ด้านขวา", "ไม่แสวงหากำไร", "ดูได้จาก", "วันที่ไม่มีแดด", "ต่ำกว่า", "สูงกว่า", "ตั้งแต่", "ผู้ใช้ไฟฟ้า", "ผู้ใช้", "ไม่มีแบตเตอรี่", "มีแบตเตอรี่", "ส่วนที่เหลือ", "ไฟที่ผลิต", "without a battery", "with a battery", "without battery", "no-battery", "off-peak", "Off-peak", "Off-Peak", "on-peak", "On-Peak", "short-term", "after-solar", "Global Solar Atlas", "Net Metering", "Payback Period", "payback period", "rooftop solar", "solar cells", "the grid", "fill in", "system size", "Location & bills", "units × Ft", "× Ft", "7% VAT", "type 1.1", "type 1.2", "type 1.3", "Rate 1.1", "Rate 1.2", "Rate 1.3", "service charge", "hybrid inverter", "per unit", "per year", "kWh/month", "(baht/unit)", "baht/unit", "a blackout", "cloudy days", "the utility", "each province", "your area"].sort((a,b)=>b.length-a.length);
+const W=["อัตราผลตอบแทนภายใน", "ใบแจ้งค่าไฟฟ้า", "เงินที่ประหยัดได้", "ภาษีมูลค่าเพิ่ม", "พลังงานแสงอาทิตย์", "เครื่องปรับอากาศ", "เครื่องใช้ไฟฟ้า", "ระยะเวลาคืนทุน", "กิโลวัตต์ชั่วโมง", "ใบแจ้งค่าไฟ", "บ้านพักอาศัย", "พลังงานไฟฟ้า", "ความเป็นจริง", "โซลาร์เซลล์", "แสวงหากำไร", "ให้เช่าพัก", "อินเวอร์เตอร์", "เครื่องคำนวณ", "ความต้องการ", "แต่ละเดือน", "แต่ละช่วง", "อยู่อาศัย", "กิโลวัตต์", "แสงอาทิตย์", "มูลค่าเพิ่ม", "พลังไฟฟ้า", "แบตเตอรี่", "การใช้ไฟฟ้า", "ทาวน์เฮาส์", "ผลตอบแทน", "เบราว์เซอร์", "ก่อนติดตั้ง", "หลังติดตั้ง", "เปลี่ยนใหม่", "ผลิตไฟฟ้า", "เชื้อเพลิง", "ไม่มีแดด", "อัตราปกติ", "หน่วยที่ใช้", "ค่าบริการ", "การไฟฟ้า", "ขนาดกลาง", "ขนาดใหญ่", "ขนาดเล็ก", "ตัดสินใจ", "ช่วงเวลา", "ความนิยม", "ก้าวหน้า", "ครบถ้วน", "แม่นยำ", "ประหยัด", "ค่าไฟฟ้า", "การใช้ไฟ", "ระยะเวลา", "คืนทุน", "ลงทุน", "ต้นทุน", "คุ้มค่า", "พื้นที่", "กลางวัน", "กลางคืน", "แค่ไหน", "ใช้เอง", "ภูมิภาค", "ตำแหน่ง", "หลังคา", "ฤดูร้อน", "ฤดูกาล", "ฤดูอื่น", "นอกพีค", "บันทึก", "ปริมาณ", "แสงแดด", "หรือไม่", "ได้รับ", "ข้อมูล", "ติดตั้ง", "ร้านค้า", "วันหยุด", "ไฟฟ้า", "ค่าไฟ", "บาท/หน่วย", "บาท/เดือน", "ชั่วคราว", "แพงกว่า", "ถูกกว่า", "มากขึ้น", "ย้อนหลัง", "เว้นว่าง", "เก็บไว้", "ใช้ไฟ", "ด้านขวา", "ไม่แสวงหากำไร", "ดูได้จาก", "วันที่ไม่มีแดด", "ต่ำกว่า", "สูงกว่า", "ตั้งแต่", "ผู้ใช้ไฟฟ้า", "ผู้ใช้", "ไม่มีแบตเตอรี่", "มีแบตเตอรี่", "ส่วนที่เหลือ", "ไฟที่ผลิต", "ขนาดระบบ", "ประมาณ 3 นาที", "without a battery", "with a battery", "without battery", "no-battery", "off-peak", "Off-peak", "Off-Peak", "on-peak", "On-Peak", "short-term", "after-solar", "Global Solar Atlas", "Net Metering", "Payback Period", "payback period", "rooftop solar", "solar cells", "the grid", "fill in", "system size", "Location & bills", "units × Ft", "× Ft", "7% VAT", "type 1.1", "type 1.2", "type 1.3", "Rate 1.1", "Rate 1.2", "Rate 1.3", "service charge", "hybrid inverter", "per unit", "per year", "kWh/month", "(baht/unit)", "baht/unit", "a blackout", "cloudy days", "the utility", "each province", "your area"].sort((a,b)=>b.length-a.length);
 const re=new RegExp('('+W.map(w=>w.replace(/[.*+?^${}()|[\]\\\/]/g,'\\$&')).join('|')+')','g');
 const unit=/(\d) (kWh|kW|kWp|บาท|หน่วย|ปี|เครื่อง|THB|baht|years|yrs|units|น\.|กิโลวัตต์)(?![A-Za-z])/g;
 const skip=/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/;
@@ -968,10 +938,8 @@ mo.observe(document.body,{childList:true,subtree:true,characterData:true});
 .scene .star circle{animation:twinkle 3s ease-in-out infinite}.scene .star circle:nth-child(2n){animation-delay:1.2s}.scene .star circle:nth-child(3n){animation-delay:2s}
 .anim #field use{transform-box:fill-box;transform-origin:50% 100%;animation:pop .6s cubic-bezier(.3,1.5,.5,1) both}
 .anim #field use:nth-child(1){animation-delay:0.70s}.anim #field use:nth-child(2){animation-delay:0.77s}.anim #field use:nth-child(3){animation-delay:0.84s}.anim #field use:nth-child(4){animation-delay:0.91s}.anim #field use:nth-child(5){animation-delay:0.98s}.anim #field use:nth-child(6){animation-delay:1.05s}.anim #field use:nth-child(7){animation-delay:1.12s}.anim #field use:nth-child(8){animation-delay:1.19s}.anim #field use:nth-child(9){animation-delay:1.26s}
-.cta,.calcbtn{position:relative;overflow:hidden;isolation:isolate}
-.cta::after,.calcbtn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-130%);animation:shine 4s ease-in-out infinite 2s;pointer-events:none}
 .cta span[aria-hidden]{display:inline-block;transition:transform .25s}
-.cta:hover span[aria-hidden]{transform:translateX(5px)}
+.cta:hover span[aria-hidden]{transform:translateX(4px) rotate(-8deg)}
 .cta,.calcbtn,.btn,button{transition:transform .2s,filter .2s,box-shadow .2s}
 .cta:hover,.calcbtn:hover{transform:translateY(-2px)}
 .cta:active,.calcbtn:active{transform:translateY(0) scale(.98)}
@@ -999,7 +967,7 @@ mo.observe(document.body,{childList:true,subtree:true,characterData:true});
 {
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!rm){document.documentElement.classList.add('anim');
- const sel='#home section h2,#home section .wrap>p,#home section .k2>div>p,.rcard,.tiers>div,.tier,.cost3 .c,.fin .c,#checks li,.steps3 li,#flow>*,.pvr,.gt,.endcta .wrap>*,.scroll';
+ const sel='#home section h2,#home section .wrap>p,#home section .k2>div>p,.rcard,.tiers>div,.tier,.cost3 .c,.cost2 .c,.fin .c,#checks li,.steps3 li,#flow>*,.pvr,.gt,.endcta .wrap>*,.scroll';
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  const arm=()=>document.querySelectorAll(sel).forEach(el=>{if(el.classList.contains('rv'))return;const sib=[...el.parentNode.children].filter(x=>x.matches(sel));el.style.setProperty('--d',Math.min(sib.indexOf(el),6)*0.08+'s');el.classList.add('rv');io.observe(el)});
  arm();
@@ -1036,7 +1004,7 @@ if(!rm){document.documentElement.classList.add('anim');
 .chart.focus .cross circle:not(.on){display:none}
 .ctip{position:absolute;z-index:3;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13.5px;line-height:1.5;padding:8px 11px;border-radius:10px;box-shadow:0 10px 26px -12px rgba(0,0,0,.5);white-space:nowrap;transform:translate(-50%,calc(-100% - 12px));transition:opacity .15s}
 .ctip[hidden]{display:block;opacity:0}
-.ctip b{font-family:Mitr,sans-serif;font-weight:500}
+.ctip b{font-family:"Noto Sans Thai",sans-serif;font-weight:700}
 .ctip .r{display:flex;align-items:center;gap:7px}.ctip .r i{width:10px;height:10px;border-radius:3px;background:var(--c)}
 .ctip .r.dim{opacity:.4}
 .mrow{border-radius:8px;cursor:default}
@@ -1076,5 +1044,147 @@ mc.addEventListener('pointermove',e=>{const row=e.target.closest('.mrow');const 
 mc.addEventListener('pointerleave',()=>{const T=mc.querySelector('.ctip');if(T)T.hidden=true});
 }
 </script>
+<style>
+.upl{background:linear-gradient(135deg,color-mix(in srgb,var(--sun) 22%,var(--panel)),var(--panel) 60%);border:1.5px dashed color-mix(in srgb,var(--org) 45%,var(--line));border-radius:20px;padding:16px 20px;margin:0 0 18px;transition:border-color .2s,background .2s}
+.upl.drag{border-color:var(--org);border-style:solid;background:color-mix(in srgb,var(--org) 10%,var(--panel))}
+.uhead{display:flex;align-items:center;gap:16px}
+.uic{width:42px;height:42px;flex:none;color:var(--org);background:color-mix(in srgb,var(--org) 12%,transparent);border-radius:12px;padding:8px}
+.utxt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.utxt b{font:700 18px "Noto Sans Thai",sans-serif}
+.utxt small{color:var(--muted);font-size:14.5px;line-height:1.5}
+.ubtn{flex:none;display:inline-flex;align-items:center;gap:8px;background:var(--org);color:#fff;font:700 16px "Noto Sans Thai",sans-serif;padding:11px 20px;border-radius:999px;cursor:pointer;min-height:44px;box-shadow:0 8px 20px -12px rgba(224,78,22,.7);transition:transform .2s,filter .2s}
+.ubtn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.ubtn:focus-within{outline:3px solid color-mix(in srgb,var(--org) 40%,transparent);outline-offset:2px}
+.ubtn input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.ubtn svg{width:18px;height:18px}
+.ubtn.busy{opacity:.6;pointer-events:none}
+.ust{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.ust .thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.ust .thumbs img{width:56px;height:56px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.ust .st{display:flex;align-items:center;gap:10px;font-weight:600}
+.ust .spin{width:18px;height:18px;border-radius:50%;border:2.5px solid color-mix(in srgb,var(--org) 25%,transparent);border-top-color:var(--org);animation:spin .8s linear infinite;flex:none}
+.ust ul{margin:8px 0 0;padding-left:20px;color:var(--ink)}
+.ust li{margin:2px 0}
+.ust .note{color:var(--muted);margin:8px 0 0;font-size:14px}
+.ust .bad{color:#c0392b}
+.ust .x{all:unset;cursor:pointer;color:var(--muted);text-decoration:underline;font-size:14px;margin-left:auto}
+input.auto,select.auto{background:color-mix(in srgb,var(--sun) 28%,var(--panel))!important;border-color:color-mix(in srgb,var(--sun) 80%,#b07d00)!important;transition:background .6s}
+label.tcard.auto,label.sub.auto{outline:3px solid color-mix(in srgb,var(--sun) 80%,#b07d00);outline-offset:2px}
+@media(max-width:640px){.uhead{flex-wrap:wrap}.ubtn{width:100%;justify-content:center}}
+</style>
+<script>
+{
+const $=id=>document.getElementById(id),EN=()=>document.documentElement.dataset.lang=='en',T=(a,b)=>EN()?b:a;
+const box=$('upl'),inp=$('uplIn'),st=$('ust'),btn=inp.closest('.ubtn');
+const SUBS=['1.1','1.2','1.3','2.1','2.2','3.1','3.2','4.1','4.2','5.1','5.2','6.1','6.2','7.1','7.2','8.1'];
+const MS=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'],MSE=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const PROMPT=`The images are photos or scans of Thai electricity bills (from MEA การไฟฟ้านครหลวง or PEA การไฟฟ้าส่วนภูมิภาค), possibly several different months. Read every bill and reply with ONLY this JSON, no other text:
+{"bills":[{"month":2,"year_be":2567,"rate":"1.2","units":573,"peak":null,"off_peak":null,"holiday":null,"partial":null,"total_baht":2739.07,"ft":0.3972,"province":"กรุงเทพมหานคร","district":"บางกะปิ","subdistrict":"หัวหมาก","history":[{"month":1,"year_be":2567,"units":540,"baht":2550.10}]}]}
+Rules:
+- One object per bill image. "month" is the billing month 1-12 (Thai bills often show it as 02/67 or ก.พ. 67; 67 means Buddhist year 2567).
+- "rate" must be one of ${SUBS.join(', ')} or null. MEA codes map directly (1.1 normal ≤150 units/month, 1.2 normal >150, 1.3 TOU, 2.1 small business normal, 2.2 small business TOU, and so on). PEA residential 1.1.1 → "1.1", 1.1.2 → "1.2", 1.2 (TOU) → "1.3"; PEA 2.1.x → "2.1", 2.2.x → "2.2".
+- "units" = total kWh used that month. For TOU bills also fill "peak", "off_peak" and "holiday" kWh; for TOD bills "peak", "partial" and "off_peak". Otherwise leave those null.
+- "total_baht" = the total amount to pay for that month including VAT (รวมเงินที่ต้องชำระ / จำนวนเงินรวม), excluding any overdue amounts from earlier months if shown separately.
+- "ft" = the Ft rate in baht per unit printed on the bill (can be negative).
+- Address: province without the word จังหวัด, district without อำเภอ/เขต, subdistrict without ตำบล/แขวง, in Thai.
+- "history": if the bill prints past months' usage (a table or bar chart with numbers), list each readable past month; otherwise [].
+- Numbers without commas. Use null for anything you cannot read clearly. Never guess.
+- If an image is not an electricity bill, return an object with all fields null for it.`;
+const num=v=>{const n=typeof v=='number'?v:parseFloat(String(v??'').replace(/[^\d.-]/g,''));return isFinite(n)?n:null};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sample=null,limits=null;
+const filled=new Set();
+const mark=el=>{if(!el)return;el.classList.add('auto');filled.add(el)};
+const setV=(id,v)=>{const el=$(id);if(!el||v==null)return false;el.value=String(v);el.dispatchEvent(new Event('input',{bubbles:true}));mark(el);return true};
+document.addEventListener('input',e=>{if(e.isTrusted&&e.target.classList&&e.target.classList.contains('auto'))e.target.classList.remove('auto')});
+const pick=(name,val)=>{const r=document.querySelector(`input[name="${name}"][value="${val}"]`);if(!r)return false;r.checked=true;r.dispatchEvent(new Event('input',{bubbles:true}));r.dispatchEvent(new Event('change',{bubbles:true}));return true}
+const applyBills=bills=>{
+ const out=[];let rate=null,addr=null,ft=null;const months={};
+ const fresh=b=>b&&(b.units!=null||b.total_baht!=null);
+ bills.filter(Boolean).forEach(b=>{if(b.rate&&SUBS.includes(String(b.rate)))rate=rate||String(b.rate);if(b.province&&!addr)addr=b;if(num(b.ft)!=null&&ft==null)ft=num(b.ft);
+  const m=num(b.month);if(m>=1&&m<=12&&fresh(b))months[m-1]={u:num(b.units),bt:num(b.total_baht),p:num(b.peak),o:num(b.off_peak),h:num(b.holiday),q:num(b.partial),main:true};
+  (Array.isArray(b.history)?b.history:[]).forEach(x=>{const k=num(x&&x.month);if(k>=1&&k<=12&&!months[k-1])months[k-1]={u:num(x.units),bt:num(x.baht)}})});
+ if(rate){const typ=+rate.split('.')[0];pick('type',typ);const tc=document.querySelector(`input[name="type"][value="${typ}"]`);tc&&mark(tc.closest('label'));
+  setTimeout(()=>{pick('sub',rate);const sc=document.querySelector(`input[name="sub"][value="${rate}"]`);sc&&mark(sc.closest('label'))},0);
+  out.push(T(`ประเภทอัตรา ${rate}`,`Tariff ${rate}`))}
+ if(addr){const sel=$('prov');const p=String(addr.province).replace(/^จังหวัด\s*/,'').replace(/^กรุงเทพ(ฯ|ฯ)?$/,'กรุงเทพมหานคร').trim();
+  const opt=[...sel.options].find(o=>o.value&&(o.value==p||p.includes(o.value)||o.value.includes(p)));
+  if(opt)setV('prov',opt.value);
+  if(addr.district)setV('amp',String(addr.district).replace(/^(อำเภอ|เขต|อ\.)\s*/,'').trim());
+  if(addr.subdistrict)setV('tam',String(addr.subdistrict).replace(/^(ตำบล|แขวง|ต\.)\s*/,'').trim());
+  out.push(T('ที่อยู่: ','Address: ')+[addr.subdistrict,addr.district,opt?opt.value:addr.province].filter(Boolean).join(', '))}
+ if(ft!=null){setV('ft',ft);out.push(T(`ค่า Ft ${ft} บาท/หน่วย`,`Ft ${ft} baht/unit`))}
+ const ml=[];
+ Object.entries(months).sort((a,b)=>a[0]-b[0]).forEach(([i,m])=>{
+  if(m.bt!=null&&m.bt>0)setV('b'+i,m.bt.toFixed(2));
+  if(m.u!=null&&m.u>0)setV('u'+i,Math.round(m.u));
+  if(m.p!=null||m.o!=null){if(m.q!=null){setV('dp'+i,m.p);setV('dq'+i,m.q);setV('do'+i,m.o)}else{setV('tp'+i,m.p);setV('to'+i,m.o);setV('th'+i,m.h)}}
+  ml.push(`${(EN()?MSE:MS)[i]}: ${[m.u!=null?m.u.toLocaleString('en-US')+T(' หน่วย',' kWh'):'',m.bt!=null?m.bt.toLocaleString('en-US',{maximumFractionDigits:2})+T(' บาท',' THB'):''].filter(Boolean).join(' · ')}${m.main?'':T(' (จากประวัติในบิล)',' (from bill history)')}`)});
+ if(ml.length)out.push(T(`ค่าไฟ ${ml.length} เดือน`,`${ml.length} month${ml.length>1?'s':''} of bills`));
+ return {out,ml}}
+const read=async files=>{
+ files=[...files].filter(f=>/^image\//.test(f.type));if(!files.length)return;
+ const max=limits?.images?.maxCount||5;if(files.length>max)files=files.slice(0,max);
+ st.hidden=false;btn.classList.add('busy');
+ const thumbs=files.map(f=>`<img alt="" src="${URL.createObjectURL(f)}">`).join('');
+ st.innerHTML=`<div class="thumbs">${thumbs}</div><div class="st"><span class="spin"></span>${T(`กำลังอ่านใบแจ้งค่าไฟ ${files.length} รูป อาจใช้เวลาสักครู่...`,`Reading ${files.length} bill photo${files.length>1?'s':''}, this can take a little while...`)}</div>`;
+ try{
+  const r=await sample.json(PROMPT,{images:files,modelTier:'default'});
+  const bills=Array.isArray(r?.bills)?r.bills:[];const {out,ml}=applyBills(bills);
+  if(!out.length){st.innerHTML=`<div class="thumbs">${thumbs}</div><div class="st bad">${T('อ่านข้อมูลจากรูปไม่ได้ ลองถ่ายใหม่ให้ชัดขึ้น เห็นทั้งใบ และไม่สะท้อนแสง','Could not read the bill. Try a sharper photo of the whole bill without glare.')}</div>`;return}
+  st.innerHTML=`<div class="thumbs">${thumbs}</div><div class="st">✓ ${T('กรอกข้อมูลให้แล้ว','Filled in for you')}<button type="button" class="x" id="uplClr">${T('ล้างค่าที่อ่านได้','Undo')}</button></div><ul>${out.map(o=>`<li>${esc(o)}</li>`).join('')}${ml.map(o=>`<li style="list-style:none;color:var(--muted)">${esc(o)}</li>`).join('')}</ul><p class="note">${T('ช่องที่กรอกให้จะเป็นสีเหลือง กรุณาตรวจดูอีกครั้ง ถ้าอ่านผิดแก้ไขได้เลย','Filled fields are highlighted in yellow. Please check them and correct anything that was misread.')}</p>`;
+  window.save&&save();
+ }catch(e){const c=e&&e.code;
+  if(['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed','images_unavailable'].includes(c)){box.hidden=true;return}
+  st.innerHTML=`<div class="thumbs">${thumbs}</div><div class="st bad">${c=='rate_limited'?T('ใช้งานถี่เกินไป ลองใหม่อีกครั้งในภายหลัง','Too many requests. Please try again later.'):c=='image_rejected'?T('ไฟล์รูปนี้ใช้ไม่ได้ ลองไฟล์ JPG หรือ PNG ที่เล็กลง','This image could not be used. Try a smaller JPG or PNG.'):T('อ่านบิลไม่สำเร็จ ลองอัปโหลดใหม่อีกครั้ง','Could not read the bill. Please try again.')}</div>`}
+ finally{btn.classList.remove('busy');inp.value=''}}
+document.addEventListener('click',e=>{if(e.target.id=='uplClr'){filled.forEach(el=>{if(el.tagName=='LABEL'){el.classList.remove('auto');return}if(el.classList.contains('auto')){el.value=el.id=='ft'?'0.1572':'';el.dispatchEvent(new Event('input',{bubbles:true}));el.classList.remove('auto')}});filled.clear();st.hidden=true;window.save&&save()}});
+inp.addEventListener('change',()=>read(inp.files));
+['dragenter','dragover'].forEach(ev=>box.addEventListener(ev,e=>{e.preventDefault();box.classList.add('drag')}));
+['dragleave','drop'].forEach(ev=>box.addEventListener(ev,e=>{e.preventDefault();box.classList.remove('drag')}));
+box.addEventListener('drop',e=>read(e.dataTransfer.files));
+(async()=>{try{if(!window.claude||!claude.use)return;sample=await claude.use('sample');if(!sample)return;limits=await sample.limits().catch(()=>null);if(!limits?.images)return;inp.accept=limits.images.mediaTypes.join(',');box.hidden=false}catch(e){}})();
+}
+</script>
+<style>
+body{line-height:1.75}
+.band{padding-block:clamp(44px,5.5vw,84px)}.band.hero{padding-top:clamp(20px,3.5svh,48px);padding-bottom:0}.hero .facts span{line-height:1.45}
+.band h2{margin-bottom:14px}
+#home .band .wrap>p,#home .k2>div>p{color:var(--muted);max-width:60ch}
+#home .band .wrap>p{margin-bottom:8px}
+.rate3,.cost3,.fin{gap:24px;margin-top:32px}
+.rcard,.cost3 .c,.fin .c{border:1px solid color-mix(in srgb,var(--line) 85%,transparent);border-radius:20px;padding:26px 28px;box-shadow:0 1px 2px rgba(15,29,58,.04)}
+.rcard h3{font-size:22px;margin-bottom:10px}
+.rcard .for{font-size:15px;line-height:1.6;margin-bottom:16px;color:var(--muted)}
+.rcard .for i{display:inline-block;font-style:normal;font-weight:600;font-size:13px;color:var(--cob);background:color-mix(in srgb,var(--cob) 10%,transparent);border-radius:999px;padding:1px 10px;margin:0 8px 4px 0}
+.rcard ul,.cost3 .c ul{padding-left:20px;margin:0 0 16px;line-height:1.65}
+.rcard li,.cost3 .c li{margin:0 0 8px}
+.rcard li::marker,.cost3 .c li::marker{color:color-mix(in srgb,var(--org) 70%,transparent)}
+.formula{border:0;border-left:3px solid var(--org);border-radius:4px 12px 12px 4px;background:var(--soft);padding:12px 16px;font-size:15px;line-height:1.7;color:var(--ink)}
+details.fx{margin-top:auto}
+details.fx summary,details.gloss summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;color:var(--cob);font-weight:600;font-size:15.5px;padding:6px 0;user-select:none}
+details.fx summary::-webkit-details-marker,details.gloss summary::-webkit-details-marker{display:none}
+details.fx summary::after,details.gloss summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+details[open].fx summary::after,details[open].gloss summary::after{transform:rotate(225deg) translateY(-2px)}
+details.fx summary:hover,details.gloss summary:hover{text-decoration:underline}
+details.fx .formula{margin-top:8px}
+details.gloss{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:12px 22px}
+details.gloss[open]{padding-bottom:18px}
+details.gloss .scroll{margin-top:8px}
+.tiers{margin-top:40px;gap:40px}
+.tier{margin-bottom:12px}
+.tiny{font-size:14.5px;line-height:1.6}
+.check{gap:22px}
+.check li b{font-size:17px}
+.flow{margin-top:32px}
+.flow div{border:1px solid var(--line);padding:22px 28px 22px 24px;border-radius:18px}
+.flow p{line-height:1.65}
+.fin .c p{color:var(--muted)}
+.fin .formula{margin-top:14px}
+.steps3{gap:18px}
+.pv{gap:12px}
+footer{line-height:1.7}.cost2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px}.cost2 .c{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 28px}.cost2 .c ul{padding-left:20px;margin:0;line-height:1.65}.cost2 .c li{margin:0 0 8px}.cost2 .c li::marker{color:color-mix(in srgb,var(--org) 70%,transparent)}.cost2 .price{font-size:clamp(30px,3.4vw,44px)}.rcard p{margin:0;color:var(--ink)}.fin .c p{margin:0}@media(max-width:700px){.cost2{grid-template-columns:minmax(0,1fr)}}.cost3 .price{font-size:clamp(26px,2.5vw,34px)!important;line-height:1.25}
+@media(max-width:700px){.rcard,.cost3 .c,.fin .c{padding:22px}.band{padding-block:48px}}
+</style>
 </body>
 </html>
